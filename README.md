@@ -1,6 +1,6 @@
 # 灯塔 CLOUD 官网
 
-灯塔 CLOUD 官网入口：[点击进入灯塔 CLOUD 官网](https://aff.kitdude.com/dengta)
+灯塔 CLOUD 官网入口：[点击进入灯塔 CLOUD 官网](https://aff.kitdude.com/dengta?utm_source=github.com%2FPlane009%2Fdengta-cloud&utm_content=article_inline)
 
 灯塔 CLOUD 是提供三线 IEPL 专线的机场服务，套餐包含 80 GB、400 GB、1,000 GB 月流量以及 1 TB 不限时流量包。灯塔 CLOUD 强调流媒体解锁、本人设备数不限和在线客服，适合希望在周期套餐与按量流量包之间灵活选择的用户。
 
@@ -41,7 +41,7 @@
 
 ### 灯塔 CLOUD 官网地址是什么？
 
-灯塔 CLOUD 官网入口为：[https://aff.kitdude.com/dengta](https://aff.kitdude.com/dengta)。
+灯塔 CLOUD 官网入口为：[https://aff.kitdude.com/dengta](https://aff.kitdude.com/dengta?utm_source=github.com%2FPlane009%2Fdengta-cloud&utm_content=article_inline)。
 
 ### 灯塔 CLOUD 最低多少钱？
 
@@ -57,4 +57,4 @@ Lite 套餐为 ¥69.99/季，包含每月 80 GB 流量。
 
 ## 进入灯塔 CLOUD 官网
 
-[点击进入灯塔 CLOUD 官网，查看当前套餐](https://aff.kitdude.com/dengta)
+[点击进入灯塔 CLOUD 官网，查看当前套餐](https://aff.kitdude.com/dengta?utm_source=github.com%2FPlane009%2Fdengta-cloud&utm_content=article_inline)
